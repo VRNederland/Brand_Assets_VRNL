@@ -1,0 +1,77 @@
+{
+  "palette": {
+    "purple": {
+      "hex": "#432581",
+      "rgb": "67, 37, 129",
+      "hsl": "260, 55%, 33%",
+      "name": "VR Nederland Purple"
+    },
+    "pink": {
+      "hex": "#df4584",
+      "rgb": "223, 69, 132",
+      "hsl": "335, 71%, 57%",
+      "name": "VR Nederland Pink"
+    },
+    "orange": {
+      "hex": "#ff8156",
+      "rgb": "255, 129, 86",
+      "hsl": "15, 100%, 67%",
+      "name": "VR Nederland Orange"
+    },
+    "background": {
+      "hex": "#ffffff",
+      "rgb": "255, 255, 255",
+      "hsl": "0, 0%, 100%",
+      "name": "Background"
+    },
+    "text": {
+      "hex": "#1a1a2e",
+      "rgb": "26, 26, 46",
+      "hsl": "240, 28%, 14%",
+      "name": "Text"
+    }
+  },
+  "usage": {
+    "buttons": {
+      "background": "purple",
+      "text": "background",
+      "hover": "pink"
+    },
+    "links": {
+      "default": "purple",
+      "hover": "pink",
+      "visited": "purple"
+    },
+    "headings": "text",
+    "body": "text",
+    "backgrounds": {
+      "page": "background",
+      "card": "background",
+      "footer": "purple"
+    },
+    "accents": {
+      "primary": "pink",
+      "secondary": "orange"
+    }
+  },
+  "gradients": {
+    "primary": {
+      "type": "linear",
+      "direction": "135deg",
+      "stops": ["purple", "pink"],
+      "css": "linear-gradient(135deg, #432581 0%, #df4584 100%)"
+    },
+    "warm": {
+      "type": "linear",
+      "direction": "135deg",
+      "stops": ["pink", "orange"],
+      "css": "linear-gradient(135deg, #df4584 0%, #ff8156 100%)"
+    },
+    "full": {
+      "type": "linear",
+      "direction": "135deg",
+      "stops": ["purple", "pink", "orange"],
+      "css": "linear-gradient(135deg, #432581 0%, #df4584 50%, #ff8156 100%)"
+    }
+  }
+}

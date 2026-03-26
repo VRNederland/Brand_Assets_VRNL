@@ -1,0 +1,216 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-03-26",
+  "baseUrl": "https://vrnederland.github.io/Brand_Assets_VRNL",
+  "brand": {
+    "name": "VR Nederland",
+    "tagline": "",
+    "website": "https://vrnederland.nl"
+  },
+  "colors": {
+    "purple": "#432581",
+    "pink": "#df4584",
+    "orange": "#ff8156",
+    "background": "#ffffff",
+    "text": "#1a1a2e"
+  },
+  "fonts": {
+    "headings": {
+      "name": "Fredoka",
+      "weights": [600],
+      "source": "Google Fonts"
+    },
+    "subheadings": {
+      "name": "Inter",
+      "weights": [400, 600],
+      "source": "Google Fonts"
+    },
+    "body": {
+      "name": "Nunito",
+      "weights": [400],
+      "source": "Google Fonts"
+    },
+    "small": {
+      "name": "Inter",
+      "weights": [400],
+      "source": "Google Fonts"
+    },
+    "googleFontsImport": "https://fonts.googleapis.com/css2?family=Fredoka:wght@600&family=Inter:wght@400;600&family=Nunito:wght@400&display=swap"
+  },
+  "logos": {
+    "vrNederland": {
+      "primary": {
+        "path": "/logos/vr-nederland/color-black/VRNL color black.png",
+        "svg": "/logos/vr-nederland/color-black/VRNL color black.svg",
+        "usage": "VR Nederland logo in kleur voor lichte achtergronden"
+      },
+      "primaryWhite": {
+        "path": "/logos/vr-nederland/color-white/VRNL color-white.png",
+        "svg": "/logos/vr-nederland/color-white/VRNL color-white.svg",
+        "usage": "VR Nederland logo in kleur met witte tekst, voor donkere achtergronden"
+      },
+      "fullWhite": {
+        "path": "/logos/vr-nederland/full-white/VRNL full white.png",
+        "svg": "/logos/vr-nederland/full-white/VRNL full white.svg",
+        "usage": "VR Nederland volledig wit logo voor donkere of gekleurde achtergronden"
+      },
+      "icons": {
+        "blackBg": {
+          "path": "/logos/vr-nederland/icons/black-bg/VRNL icon black bg.png",
+          "svg": "/logos/vr-nederland/icons/black-bg/VRNL icon black bg.svg",
+          "jpg": "/logos/vr-nederland/icons/black-bg/VRNL icon black bg.jpg",
+          "usage": "VR Nederland icoon met zwarte achtergrond"
+        },
+        "whiteBg": {
+          "path": "/logos/vr-nederland/icons/white-bg/VRNL icon white bg.png",
+          "svg": "/logos/vr-nederland/icons/white-bg/VRNL icon white bg.svg",
+          "jpg": "/logos/vr-nederland/icons/white-bg/VRNL icon white bg.jpg",
+          "usage": "VR Nederland icoon met witte achtergrond"
+        },
+        "colorBlack": {
+          "path": "/logos/vr-nederland/icons/transparent-bg/VRNL icon color black.png",
+          "svg": "/logos/vr-nederland/icons/transparent-bg/VRNL icon color black.svg",
+          "usage": "VR Nederland icoon in kleur met zwarte tekst, transparante achtergrond"
+        },
+        "colorWhite": {
+          "path": "/logos/vr-nederland/icons/transparent-bg/VRNL icon color white.png",
+          "svg": "/logos/vr-nederland/icons/transparent-bg/VRNL icon color white.svg",
+          "usage": "VR Nederland icoon in kleur met witte tekst, transparante achtergrond"
+        }
+      },
+      "socialCovers": {
+        "facebook": {
+          "default": "/logos/vr-nederland/social-covers/facebook/VRNL cover FB.jpg",
+          "black": "/logos/vr-nederland/social-covers/facebook/VRNL cover FB black.jpg",
+          "white": "/logos/vr-nederland/social-covers/facebook/VRNL cover FB white.jpg"
+        },
+        "linkedin": {
+          "default": "/logos/vr-nederland/social-covers/linkedin/VRNL cover LI.jpg",
+          "black": "/logos/vr-nederland/social-covers/linkedin/VRNL cover LI black.jpg",
+          "white": "/logos/vr-nederland/social-covers/linkedin/VRNL cover LI white.jpg"
+        }
+      }
+    },
+    "vrNetherlands": {
+      "primary": {
+        "path": "/logos/vr-netherlands/VR Netherlands.png",
+        "svg": "/logos/vr-netherlands/VR Netherlands.svg",
+        "usage": "VR Netherlands logo (English branding)"
+      }
+    },
+    "vrOpLocatie": {
+      "primary": {
+        "path": "/logos/vr-op-locatie/VR op Locatie logo.png",
+        "usage": "VR op Locatie hoofdlogo in kleur"
+      },
+      "primaryWhite": {
+        "path": "/logos/vr-op-locatie/VROpLocatie_Wit.png",
+        "usage": "VR op Locatie wit logo voor donkere achtergronden"
+      },
+      "nl": {
+        "primary": {
+          "path": "/logos/vr-op-locatie/nl/VR op locatie.png",
+          "svg": "/logos/vr-op-locatie/nl/VR op locatie.svg",
+          "usage": "VR op Locatie logo (generiek)"
+        },
+        "withNL": {
+          "path": "/logos/vr-op-locatie/nl/VR op locatie nl.png",
+          "svg": "/logos/vr-op-locatie/nl/VR op locatie nl.svg",
+          "usage": "VR op Locatie logo met 'nl' aanduiding"
+        },
+        "white": {
+          "path": "/logos/vr-op-locatie/nl/VR op locatie logo wit nieuw.png",
+          "usage": "VR op Locatie wit logo (nieuwste versie)"
+        }
+      },
+      "be": {
+        "primary": {
+          "path": "/logos/vr-op-locatie/be/VR op locatie be.png",
+          "svg": "/logos/vr-op-locatie/be/VR op locatie be.svg",
+          "usage": "VR op Locatie Belgie logo"
+        },
+        "white": {
+          "path": "/logos/vr-op-locatie/be/VR op locatie be wit.png",
+          "usage": "VR op Locatie Belgie wit logo"
+        },
+        "whiteFlatdesign": {
+          "path": "/logos/vr-op-locatie/be/VR op locatie be wit_full flatdesign.png",
+          "usage": "VR op Locatie Belgie wit logo (flat design)"
+        },
+        "whiteSchaduw": {
+          "path": "/logos/vr-op-locatie/be/VR op locatie be_full white_schaduw.png",
+          "usage": "VR op Locatie Belgie wit logo met schaduw"
+        },
+        "kortZwart": {
+          "path": "/logos/vr-op-locatie/be/VROL logo kort zwart.png",
+          "usage": "VR op Locatie Belgie kort logo in zwart"
+        },
+        "voorkant": {
+          "path": "/logos/vr-op-locatie/be/VROL Logo voorkant kopie.png",
+          "usage": "VR op Locatie Belgie voorkant logo"
+        }
+      }
+    },
+    "vrOnSite": {
+      "primary": {
+        "path": "/logos/vr-on-site/VR On Site.png",
+        "svg": "/logos/vr-on-site/VR On Site.svg",
+        "usage": "VR On Site logo (English branding)"
+      },
+      "primaryHiRes": {
+        "path": "/logos/vr-on-site/VR On Site 5x.png",
+        "usage": "VR On Site logo hoge resolutie (5x)"
+      },
+      "white": {
+        "path": "/logos/vr-on-site/VR On Site white.png",
+        "usage": "VR On Site wit logo voor donkere achtergronden"
+      }
+    },
+    "vrPortal": {
+      "primary": {
+        "path": "/logos/vr-portal/VR portal.png",
+        "svg": "/logos/vr-portal/VR portal.svg",
+        "usage": "VR Portal logo"
+      },
+      "primaryHiRes": {
+        "path": "/logos/vr-portal/VR portal 5x.png",
+        "usage": "VR Portal logo hoge resolutie (5x)"
+      }
+    }
+  },
+  "images": {
+    "team": [
+      {
+        "name": "Bram",
+        "photos": {
+          "portrait": "/images/team/Bram.png",
+          "circle": "/images/team/Profielfoto_Circle_Bram.png",
+          "edited": "/images/team/[250429]Bram_Edited.jpeg",
+          "headset": "/images/team/[250429]Bram_Headset_Edited.jpeg"
+        }
+      },
+      {
+        "name": "Eva",
+        "photos": {
+          "edited": "/images/team/[250429]Eva_Edited.jpeg",
+          "headset": "/images/team/[250429]Eva_Edited_Headset.jpeg"
+        }
+      },
+      {
+        "name": "Stan",
+        "photos": {
+          "portrait": "/images/team/Stan.png",
+          "email": "/images/team/Stan-Email-Foto.png",
+          "edited": "/images/team/[250429]Stan_Edited.jpeg",
+          "headset": "/images/team/[250429]Stan_Headset_Edited.jpeg"
+        }
+      }
+    ],
+    "events": [],
+    "speakers": [],
+    "media": [],
+    "partners": [],
+    "misc": []
+  },
+  "videos": []
+}
